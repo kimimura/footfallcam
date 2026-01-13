@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['name_tag']
+
+roboflow:
+  workspace: potateos-crafting-table
+  project: name-tag-detection-r32i8
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/potateos-crafting-table/name-tag-detection-r32i8/dataset/1

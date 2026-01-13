@@ -1,0 +1,12 @@
+# YOLO Dataset Configuration
+# Updated to use Roboflow dataset
+
+# Dataset paths (relative to project root)
+path: dataset/roboflow  # Root directory of Roboflow dataset
+train: train/images     # Train images (32 images)
+val: valid/images       # Validation images (8 images)
+test: test/images       # Test images (4 images)
+
+# Class names
+names:
+  0: name_tag  # Only one class: name tags
